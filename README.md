@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Mohamed
 
-<!--
-**Hamod8082/Hamod8082** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm getting started in cybersecurity. This page is what I'm actually learning and building, not a list of buzzwords.
 
-Here are some ideas to get you started:
+## What I'm learning
+- Networking basics (TCP/IP, DNS, HTTP) and how attacks use them
+- Linux and the command line
+- Web security fundamentals (OWASP Top 10)
+- Python scripting for security tasks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+Small projects in this account, each with a README that explains what it does and what I learned.
+
+## Practice
+Hands-on labs and write-ups. Links go here as I finish them.
+
+## Contact
+- GitHub: you're here
