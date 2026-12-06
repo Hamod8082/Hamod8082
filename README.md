@@ -3,7 +3,9 @@
 I'm getting started in cybersecurity. This page is what I'm actually learning and building, not a list of buzzwords.
 
 ## What I'm learning
-- Networking basics (TCP/IP, DNS, HTTP) and how attacks use them
+- CCNA and CCNP (networking)
+- MCSA (Windows Server)
+- Cloud fundamentals
 - Linux and the command line
 - Web security fundamentals (OWASP Top 10)
 - Python scripting for security tasks
